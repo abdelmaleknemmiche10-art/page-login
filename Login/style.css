@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poiret+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100&display=swap');
+*{
+    padding: 0 ;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+
+    background-image: url(adds/background.jpg);
+    background-size: 100%;
+    font-family: "Orbitron" , serif;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    margin: 0 0.5rem;
+    max-width: 1200px; 
+}
+.title{
+    margin-left: 5rem;
+    color: antiquewhite;
+}
+.navigation ul{
+    display: flex;
+    margin-left: 4rem;
+    gap: 2rem;
+    list-style-type: none;
+}
+.navigation a{
+    text-decoration: none;
+    color: antiquewhite;
+    transition: transform 0.2s;
+}
+.navigation a:hover{
+    color: rgb(201, 239, 248);
+}
+.btnlogin{
+    display: flex;
+    gap: 2rem;
+    margin-left: 10rem;
+    padding: 10px 50px ;
+    border-radius: 10px;
+    background-color: transparent;
+    border-color: aliceblue;
+     transition: transform 0.3s ease
+}
+.btnlogin:hover{
+    transform: scale(1.15);
+}
+.btnlogin h3{
+    font-family: "Poiret One" , serif;
+    font-size: 20px;
+    color: rgb(17, 16, 15);
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    width: 20rem;
+    height: 20rem;
+    margin: 5% 40%;
+    border-radius: 3%;
+    position: relative;
+}
+.titlelogin{
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.menu{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.email{
+
+    position: relative;
+    margin: 7% 7% 7% -5%;
+    
+}
+.email input{
+    padding: 5%;
+    border: none;
+    outline: none;
+    border-bottom:  solid 2px gray;
+}
+.checkbox{
+    font-family: serif;
+    font-size: 14px;
+    color: rgb(56, 50, 50);
+}
+.logbtn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 9rem;
+    height: 3rem;
+    margin-top: 1rem;
+    border: solid 1px ;
+    border-radius: 10px;
+    font-size: large;
+    font-family:"Orbitron" , serif;
+    background-color: rgba(0, 0, 0, 0.774);
+    color: aliceblue;
+}
+.signup{
+    font-size: 13px;
+    font-family: normal;
+}
